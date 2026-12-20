@@ -1,0 +1,1 @@
+# CaptureCraft core package
